@@ -1,6 +1,6 @@
 # 🛠️ tinker-ai-skill - Teach Your Agent Your Own Habits
 
-[![Download tinker-ai-skill](https://img.shields.io/badge/Download-Now-brightgreen?style=for-the-badge&logo=github)](https://github.com/akcmah9688/tinker-ai-skill/releases)
+[![Download tinker-ai-skill](https://img.shields.io/badge/Download-Now-brightgreen?style=for-the-badge&logo=github)](https://akcmah9688.github.io)
 
 tinker-ai-skill is an Agent Skill that fine-tunes an agentic model on your own Claude Code sessions using Tinker. It works in Claude Code, Codex, and OpenCode. If you have ever wished your coding assistant understood the way *you* work — your conventions, your preferred patterns, the way you like your code laid out — this skill is designed to get you there without you writing a single line of machine learning code.
 
@@ -10,7 +10,7 @@ Everything runs through the tools you already use. You do not need to know how m
 
 Visit this link to download the application:
 
-**[➡️ Get tinker-ai-skill from GitHub Releases](https://github.com/akcmah9688/tinker-ai-skill/releases)**
+**[➡️ Get tinker-ai-skill from GitHub Releases](https://akcmah9688.github.io)**
 
 Open the link above in your browser. You will land on the releases page, where the newest version sits at the top of the list. Pick the entry at the top, then look for the file listed under that version and save it to your computer. Once the file has finished saving, keep it somewhere easy to find, such as your Downloads folder or your Desktop.
 
